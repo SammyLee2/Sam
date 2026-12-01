@@ -1,0 +1,1 @@
+globalThis.monitorPublished = {"snapshotId": "scl-golden-2027q1-r1", "lastSuccessfulAt": "2026-11-29T10:06:06+00:00"};

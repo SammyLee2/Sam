@@ -1,0 +1,60 @@
+/* Local typefaces keep the portfolio legible on offline Windows workstations. */
+.book{--ink:#182d3d;--muted:#526570;--line:#cbd4d5;--paper:#fafbf8;--accent:#0c625c;color:var(--ink);background:var(--paper);min-height:100vh;font:15px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.book a:focus-visible,.book button:focus-visible,.book select:focus-visible{outline:2px solid #1678ab;outline-offset:3px}
+.book-top{min-height:65px;padding:0 clamp(18px,4.5vw,80px);display:flex;align-items:center;gap:18px;background:#193342;color:#fff;border-bottom:3px solid #94b8a9}
+.book-brand{font:600 30px/1 Georgia,serif;letter-spacing:-1.6px;color:#fff;display:flex;align-items:center;gap:9px}
+.brand-mark{color:#c7dbcb;font:35px/1 Georgia,serif;transform:rotate(-15deg);display:inline-block}
+.book-name{font-size:13px;color:#d3e0df;border-left:1px solid #718590;padding-left:16px}
+.book-top nav{display:flex;align-self:stretch;margin-left:clamp(8px,4vw,70px)}
+.book-top nav a{display:grid;align-items:center;padding:0 18px;color:#d7e2e3;font-weight:600;border-bottom:3px solid transparent;margin-bottom:-3px}
+.book-top nav a[aria-current]{border-bottom-color:#f2d299;color:white;background:#243e4c}
+.edition{margin-left:auto;color:#dfebe4;font-size:12px;text-align:right}
+main.book-main{width:min(100%,1470px);margin:0 auto;padding:32px clamp(18px,4.5vw,80px) 65px;max-width:none;box-sizing:border-box}
+.book-heading{display:flex;align-items:end;justify-content:space-between;border-bottom:2px solid #29434e;padding:8px 0 20px;margin-bottom:0;gap:12px}
+.book h1{font:normal clamp(40px,4.4vw,64px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.05em;color:#142d3c;margin:7px 0 0}
+.section-label{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:700;color:#40605e}
+.counter{color:var(--muted);font-size:14px;white-space:nowrap}.counter b{font:normal 24px Georgia,serif;color:var(--ink);margin-right:4px}
+.book-scroll{overflow-x:auto}.book table{border-collapse:collapse;width:100%;font-size:14px;border:0;background:transparent}
+.book .ledger th,.book .ledger td,.book .md-segments th,.book .md-segments td{border-bottom:1px solid var(--line);padding:14px 12px;line-height:1.45;text-align:left;color:var(--ink);background:transparent}
+.book .ledger thead th,.book .md-segments thead th{background:#eef2ef;text-transform:none;letter-spacing:0;font-size:12px;color:#475b63;font-weight:650;white-space:nowrap}
+.book .ledger th:first-child,.book .ledger td:first-child{padding-left:14px}
+.book .ledger tbody th{font-weight:650}.book .ledger tbody tr:hover{background:#f1f5f1}
+.book .ledger .digits,.book .calibration td.digits,.book .calibration thead tr:nth-child(2) th,.book .md-segments td{text-align:right;white-space:nowrap;font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:13px}
+.book .ledger td[data-date]{text-align:left}.book .ledger th small,.book .ledger td small{display:block;font:normal 12px/1.4 "Segoe UI",Arial,sans-serif;color:var(--muted);margin-top:3px}
+.book .ledger a,.book .model-links a,.book .trail a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#99b9b0}
+.book .row-link{font:600 18px/1.2 Georgia,serif}.open-arrow{font-family:Arial,sans-serif;font-size:13px;margin-left:4px}
+.review-state{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:650;white-space:nowrap;color:#3d505a}
+.review-state i{display:block;width:7px;height:7px;background:currentColor}.review-state.watch{color:#805712}.review-state.action,.review-state.failed{color:#a13c29}.review-state.healthy{color:#23634e}.review-state.immature,.review-state.pending{color:#52578a}
+.book .sheet-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:22px 0 9px;border-bottom:1px solid #597079}
+.book .sheet-title h2,.book .md-segments h3{font:normal 25px/1.15 Georgia,serif;letter-spacing:-.035em;margin:0}
+.book .sheet-title>span,.book .inspect>span,.book .model-links>span{font-size:12px;color:var(--muted)}
+.book .sheet-title b{font-weight:650;color:var(--ink)}.book .book-empty{padding:22px 0;color:var(--muted)}
+.book .trail{font-size:12px;color:var(--muted);margin-bottom:9px}.trail span{margin:0 4px}
+.detail-meta{display:flex;gap:clamp(20px,5vw,95px);flex-wrap:wrap;margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
+.detail-meta dt,.month-select,.book .md-field>span,.book .md-inline{color:var(--muted);font-weight:600;font-size:11px}.detail-meta dd{font-size:14px;margin:1px 0 0}
+.book select{background:#fff;border:1px solid #aebdbd;border-radius:2px;padding:5px 8px;color:var(--ink);font-family:inherit;font-size:13px;line-height:1.4}
+.month-select{display:grid;gap:4px}.book .md-filters{margin:0;padding:10px 0;display:flex;align-items:end;gap:15px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.book .md-field{display:grid;gap:2px}.book .md-reset{margin:0 0 2px auto;font-weight:500;font-size:12px}.book .calibration th[colspan]{text-align:center;border-bottom:1px solid var(--line)}
+.book .calibration td,.book .calibration th{padding-top:6px;padding-bottom:6px}.book .calibration td:nth-child(2),.book .calibration td:nth-child(5),.book .calibration thead tr:first-child th:nth-child(2),.book .calibration thead tr:first-child th:nth-child(3){border-left:1px solid var(--line)}
+.metric-choice,.book .inspect button,.book .md-segments button{background:none;border:0;padding:0;font:600 14px "Segoe UI",Arial,sans-serif;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:3px}.metric-choice[aria-pressed=true]{color:var(--ink);text-decoration-thickness:2px}
+.book .signals,.book-charts{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.signals ul{list-style:none;margin:0;padding:0}.signals li{display:flex;align-items:baseline;gap:10px;justify-content:space-between;border-bottom:1px solid var(--line);padding:7px 0;font-size:13px}.signals li>span:nth-child(2){flex:1}.signals li>b{font:13px Consolas,monospace}
+.book .inspect,.model-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px}.book .inspect button{font-size:12px}
+.book .book-charts h3{font-size:14px;font-weight:650;margin:14px 0 4px;color:var(--ink)}
+.book .legend{margin:7px 0 5px}.book .chart{margin:0;position:relative}.book .chart-tip{max-width:100%;white-space:normal}
+.book .md-segments{border:0;border-radius:0;padding:0;margin:25px 0 12px;box-shadow:none}.book .md-section-head{margin:0;border-bottom:1px solid #597079;padding:0 0 8px}.book .md-section-head p{font-size:12px;color:var(--muted)}
+.book .md-segments tbody th{font-size:12px}.book .md-badge{background:none;padding:0;border-radius:0}.book .md-table-controls{gap:8px}
+.book .audit-warning,.book .refresh-notice.stale{background:#fcf0d7;border-left:3px solid #865e20;padding:9px 12px}.book .audit-warning .review-state{margin-right:8px}
+.book .refresh-notice:not(.stale){font-size:11px;background:none;border:0;border-radius:0;padding:0 0 7px;margin:0;color:var(--muted)}.model-links{font-size:12px;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:760px){.book-top{gap:10px}.book-name,.edition{display:none}.book-top nav{margin-left:auto}.book .signals,.book-charts{grid-template-columns:1fr;gap:6px}.book .ledger{min-width:640px}.book .calibration{min-width:760px}.book .sheet-title{flex-wrap:wrap}.book-main .detail-meta{gap:14px 24px}.book .md-filters{gap:7px}.book .book-heading{align-items:start}.month-select{min-width:95px}.book-top{min-height:52px}}
+.book .table-note{font-size:12px;margin:8px 0;color:var(--muted)}
+
+:root:has(.book){color-scheme:only light}.book-top{padding-inline:max(calc((100% - 1310px)/2),clamp(18px,4.5vw,80px))}
+.book .book-heading + .book-scroll .ledger tr td:nth-child(2),.book .book-heading + .book-scroll .ledger tr td:nth-child(3){text-align:left}
+.book .ledger[aria-label="Calibration across products"] thead th:not(:first-child){text-align:right}
+.book .source-date{white-space:nowrap;text-align:left;font-variant-numeric:tabular-nums}
+.book .review-state.MODEL_MONTH_MISMATCH,.book .review-state.PERIOD_UNMATCHED,.book .review-state.LOSS_BASIS_HOLD{color:#835117}
+.book .review-state.ACTUAL_MISSING,.book .review-state.CREDIBILITY_UNKNOWN{color:#526570}
+.book .common-reference{padding:8px 0;margin:0;color:#344a57}
+.book .ledger[aria-label="Published calibration"] td:last-child{min-width:165px}
+.book .ledger[aria-label="Published calibration"] th,.book .ledger[aria-label="Published calibration"] td{padding:9px 8px}
