@@ -1,0 +1,15 @@
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+.Rhistory
+.RData
+__pycache__/
+node_modules/
+.DS_Store
+/Products/
+/private/
+/local-data/
+/runtime/
+/logs/
